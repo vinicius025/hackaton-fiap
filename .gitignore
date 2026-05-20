@@ -9,3 +9,6 @@ venv/
 dist/
 build/
 uploads/
+node_modules/
+package-lock.json
+package.json
